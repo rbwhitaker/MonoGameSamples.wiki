@@ -30,3 +30,15 @@ Running the model through Blender seems to fix this.
 3. Import the FBX file.
 4. Export the project as an FBX file.
 5. Save the project in a .blend file for future reference.
+
+## Models with Bones
+
+In models with bones, there is a chance of getting this error:
+
+> Skeleton has 75 bones, but the maximum supported is 72.
+
+The maximum supported will remain the same, but the specific count depends on the model.
+
+Blender adds "leaf" bones to things when doing an FBX export. This adds more bones than you see in Blender, and is a potential problem here.
+
+When exporting models with bones, in the settings under **Armature**, uncheck the **Add Leaf Bones** checkbox to get around this issue.
